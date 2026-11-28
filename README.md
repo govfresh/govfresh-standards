@@ -29,3 +29,7 @@ It implements no CSS, JS, or components. The implementation lives in [`govfresh-
 - `luke.fretwell.github.io`
 
 Not `southern-unionists`, `emmettfretwell`, or any ScanGov site — out of scope for now (the first two) or a source-only reference that never becomes a consumer (ScanGov).
+
+## License
+
+[CC0 1.0 Universal](LICENSE): public domain dedication. Use, adapt or copy these standards without asking or attributing, though attribution is welcome.
