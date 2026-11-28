@@ -1,4 +1,4 @@
-# lf-standards
+# govfresh-standards
 
 Canonical source of truth for the design system shared by `luke.fretwell.github.io` and `govfresh.github.io`.
 
@@ -6,7 +6,7 @@ This repo answers:
 
 > What principles, requirements, and conventions should these sites follow?
 
-It implements no CSS, JS, or components. The implementation lives in [`lf-ui`](https://github.com/govfresh/lf-ui).
+It implements no CSS, JS, or components. The implementation lives in [`govfresh-ui`](https://github.com/govfresh/govfresh-ui).
 
 ## Domains
 
@@ -18,7 +18,7 @@ It implements no CSS, JS, or components. The implementation lives in [`lf-ui`](h
 
 ## What does not belong here
 
-- CSS, JavaScript, or component implementation (→ `lf-ui`)
+- CSS, JavaScript, or component implementation (→ `govfresh-ui`)
 - AI prompts or build/review workflows (→ `lf-skills`, once it exists)
 - Full copies of external standards such as WCAG — reference them, don't restate them
 
