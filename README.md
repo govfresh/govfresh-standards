@@ -6,7 +6,7 @@ This repo answers:
 
 > What principles, requirements, and conventions should these sites follow?
 
-It implements no CSS, JS, or components. The implementation lives in [`lf-ui`](https://github.com/lukefretwell/lf-ui). See `../lf-design-system-plan.md` in the local working copy for the full plan and migration checklist this repo is part of.
+It implements no CSS, JS, or components. The implementation lives in [`lf-ui`](https://github.com/govfresh/lf-ui).
 
 ## Domains
 
