@@ -19,7 +19,7 @@ It implements no CSS, JS, or components. The implementation lives in [`govfresh-
 ## What does not belong here
 
 - CSS, JavaScript, or component implementation (→ `govfresh-ui`)
-- AI prompts or build/review workflows (→ `lf-skills`, once it exists)
+- AI prompts or build/review workflows (→ `govfresh-skills`, once it exists)
 - Full copies of external standards such as WCAG — reference them, don't restate them
 
 ## Consumers
