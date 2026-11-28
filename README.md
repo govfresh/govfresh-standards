@@ -1,6 +1,6 @@
 # govfresh-standards
 
-Canonical source of truth for the design system shared by `luke.fretwell.github.io` and `govfresh.github.io`.
+Canonical source of truth for GovFresh's design system, shared by `govfresh.github.io`, `schemaGov` and `luke.fretwell.github.io`.
 
 This repo answers:
 
@@ -24,7 +24,8 @@ It implements no CSS, JS, or components. The implementation lives in [`govfresh-
 
 ## Consumers
 
-- `luke.fretwell.github.io`
 - `govfresh.github.io`
+- `schemaGov`
+- `luke.fretwell.github.io`
 
 Not `southern-unionists`, `emmettfretwell`, or any ScanGov site — out of scope for now (the first two) or a source-only reference that never becomes a consumer (ScanGov).
