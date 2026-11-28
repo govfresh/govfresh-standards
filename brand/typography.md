@@ -18,4 +18,4 @@ Source: `govfresh.github.io`'s existing font stack, chosen as canonical because 
 
 ## Implementation
 
-Font files are vendored locally in `lf-ui/vendor/fonts/`, loaded via local `@font-face` declarations — no external font requests. See `lf-ui/README.md`.
+Font files are vendored locally in `govfresh-ui/vendor/fonts/`, loaded via local `@font-face` declarations — no external font requests. See `govfresh-ui/README.md`.

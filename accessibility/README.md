@@ -6,7 +6,7 @@ Relationship:
 
 1. W3C WCAG 2.2 (external, authoritative)
 2. This document — the specific baseline and any site-specific interpretation
-3. `lf-ui` — implementation (focus states, semantic markup, form errors, etc.)
+3. `govfresh-ui` — implementation (focus states, semantic markup, form errors, etc.)
 4. The two sites
 
 Do not restate WCAG here — reference the specific success criteria that matter when a real decision needs one.
