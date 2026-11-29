@@ -27,7 +27,7 @@ It implements no CSS, JS, or components. The implementation lives in [`govfresh-
 - `govfresh.github.io`
 - `schemaGov`
 - `lukefretwell.github.io`
-- `southern-unionists` (adoption in progress)
+- `southern-unionists`
 
 Not `emmettfretwell` (out of scope for now) or any ScanGov site (a source-only reference that never becomes a consumer).
 
