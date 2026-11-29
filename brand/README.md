@@ -1,6 +1,6 @@
 # Brand
 
-Color and typography decisions for `luke.fretwell.github.io` and `govfresh.github.io`.
+Color and typography decisions for `lukefretwell.github.io`, `govfresh.github.io` and `southern-unionists`.
 
 - [`color.md`](color.md) — the canonical accent color and why it was chosen over the alternatives
 - [`typography.md`](typography.md) — the canonical font stack and why it was chosen over the alternatives

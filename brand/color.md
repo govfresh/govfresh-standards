@@ -7,7 +7,7 @@
 | Light | `#0050d8` |
 | Dark | `#4a90e2` |
 
-Source: `luke.fretwell.github.io`'s existing scheme, chosen over `govfresh.github.io`'s current colors because it was a deliberate, already-tuned choice for both light and dark mode, not a Bootstrap default left unmodified.
+Source: `lukefretwell.github.io`'s existing scheme, chosen over `govfresh.github.io`'s current colors because it was a deliberate, already-tuned choice for both light and dark mode, not a Bootstrap default left unmodified.
 
 ## What this replaces
 
