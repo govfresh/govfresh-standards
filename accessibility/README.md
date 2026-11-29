@@ -1,6 +1,6 @@
 # Accessibility
 
-Proposed baseline: WCAG 2.2 Level AA, the same target `marin-digital-standards` and `marin-ui` hold Marin's products to. Not yet confirmed against any site's current state — `lukefretwell.github.io`, `govfresh.github.io` and `southern-unionists` haven't been audited against this baseline yet.
+Proposed baseline: WCAG 2.2 Level AA, the same target `marin-digital-standards` and `marin-ui` hold Marin's products to. Conformance is not yet confirmed for any site. `lukefretwell.github.io` and `govfresh.github.io` haven't been audited against this baseline. `southern-unionists` has had an automated audit and keyboard checks, but no screen reader testing.
 
 Relationship:
 
