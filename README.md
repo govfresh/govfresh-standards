@@ -1,6 +1,6 @@
 # govfresh-standards
 
-Canonical source of truth for GovFresh's design system, shared by `govfresh.github.io`, `schemaGov` and `luke.fretwell.github.io`.
+Canonical source of truth for GovFresh's design system, shared by `govfresh.github.io`, `schemaGov`, `lukefretwell.github.io` and `southern-unionists`.
 
 This repo answers:
 
@@ -26,9 +26,10 @@ It implements no CSS, JS, or components. The implementation lives in [`govfresh-
 
 - `govfresh.github.io`
 - `schemaGov`
-- `luke.fretwell.github.io`
+- `lukefretwell.github.io`
+- `southern-unionists` (adoption in progress)
 
-Not `southern-unionists`, `emmettfretwell`, or any ScanGov site — out of scope for now (the first two) or a source-only reference that never becomes a consumer (ScanGov).
+Not `emmettfretwell` (out of scope for now) or any ScanGov site (a source-only reference that never becomes a consumer).
 
 ## License
 
