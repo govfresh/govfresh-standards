@@ -33,7 +33,7 @@ Met, Not yet, or N/A (does not apply).
 | 1.2.9 Audio-only (Live) | N/A | N/A | N/A |
 | 1.3.6 Identify Purpose | Met | Met | Met |
 | 1.4.6 Contrast (Enhanced) | Met | Met | Met |
-| 1.4.7 Low or No Background Audio | Not yet | N/A | N/A |
+| 1.4.7 Low or No Background Audio | Met | N/A | N/A |
 | 1.4.8 Visual Presentation | Met | Met | Met |
 | 1.4.9 Images of Text (No Exception) | Not yet | Met | Met |
 | 2.1.3 Keyboard (No Exception) | Met | Met | Met |
@@ -58,13 +58,12 @@ Met, Not yet, or N/A (does not apply).
 | 3.3.5 Help | Met | Met | Met |
 | 3.3.6 Error Prevention (All) | N/A | N/A | N/A |
 | 3.3.9 Accessible Authentication (Enhanced) | N/A | N/A | N/A |
-| **Totals (met / not yet / N/A)** | **16 / 9 / 6** | **17 / 4 / 10** | **20 / 1 / 10** |
+| **Totals (met / not yet / N/A)** | **17 / 8 / 6** | **17 / 4 / 10** | **20 / 1 / 10** |
 
 ## Why not yet
 
 - **Old content keeps its words.** Old posts, thoughts, briefs, papers, research and book pages are not rewritten, so their warnings stay. On govfresh.github.io that covers 1.4.9 (screenshots with text), 2.4.9 (one link name for two places, web addresses as link text), 2.4.10, 3.1.3, 3.1.4 and 3.1.5. On lukefretwell.github.io it covers one 2025 note (3.1.3, 3.1.4).
 - **1.2.6, 1.2.7:** sign language and extended audio description need video production. Every GovFresh video has a transcript.
-- **1.4.7:** podcast episodes have not been checked for background sound.
 - **2.4.10 on lukefretwell.github.io:** the about page and the bio page run more than 300 words with no heading.
 - **3.1.5:** lukefretwell.github.io's "What they say" page quotes people in their own words (grade 10). schemaGov's site index is a list of page names, which scores at grade 11.
 
